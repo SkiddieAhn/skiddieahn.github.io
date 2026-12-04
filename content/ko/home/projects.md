@@ -26,7 +26,7 @@ subtitle = ""
   * 장편 비디오 벤치마크에서 균일 분할 vs. 장면 기반 분할 **Video QA 비교 실험** 수행
   """
 
-[[experience]]
+[[academic_projects]]
   title = "AI 기반 식품 유통기한 관리 챗봇"
   company = "가톨릭대학교"
   company_url = ""

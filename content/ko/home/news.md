@@ -13,6 +13,7 @@ title = "최근 소식🎉"
   padding = ["20px", "0", "20px", "0"]
 +++
 
+- **[2026년 12월]** 🎉 **Google Scholar** 기준 논문 **누적 인용 수 100회** 달성!
 - **[2025년 12월]** 🎉 **NVIDIA GTC 2026** (San Jose, CA, USA) 포스터 발표 승인 - Scene-Aware Video RAG
 - **[2025년 11월]** 📄 **SAC 2026** (Thessaloniki, Greece) **구두 발표(ORAL)** 논문 **2편** 게재 승인
 - **[2025년 11월]** 📄 **WACV 2026** (Arizona, USA) 논문 **2편** 게재 승인

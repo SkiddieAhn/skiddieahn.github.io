@@ -13,6 +13,7 @@ title = "Recent News🎉"
   padding = ["20px", "0", "20px", "0"]
 +++
 
+- **[Dec 2026]** 🎉 A new milestone: **100 citations** on **Google Scholar**!
 - **[Dec 2025]** 🎉 Poster accepted to **NVIDIA GTC 2026** (San Jose, USA) - Scene-Aware Video RAG
 - **[Nov 2025]** 📄 **Two papers** accepted to **SAC 2026** (Thessaloniki, Greece) as **ORAL** presentations
 - **[Nov 2025]** 📄 **Two papers** accepted to **WACV 2026** (Arizona, USA)

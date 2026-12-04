@@ -248,3 +248,53 @@ ul.network-icon a:not(:last-child)::after {
 .wg-about .portrait-title h2 {
   font-weight: 700 !important;
 }
+
+// Academic projects are grouped below the featured project list.
+.academic-projects {
+  margin-top: 1rem;
+}
+
+.academic-projects-toggle {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 0.65rem 1rem;
+  border: 1px solid currentColor;
+  border-radius: 0.35rem;
+  color: $sta-primary;
+  font-size: 0.95rem;
+  font-weight: 600;
+  line-height: 1.5;
+  list-style: none;
+  cursor: pointer;
+
+  &::-webkit-details-marker {
+    display: none;
+  }
+
+  &::after {
+    content: "";
+    width: 0.45rem;
+    height: 0.45rem;
+    border-right: 2px solid currentColor;
+    border-bottom: 2px solid currentColor;
+    transform: translateY(-0.1rem) rotate(45deg);
+  }
+
+  &:hover {
+    background-color: rgba($sta-primary, 0.08);
+  }
+
+  &:focus-visible {
+    outline: 2px solid currentColor;
+    outline-offset: 3px;
+  }
+}
+
+.academic-projects[open] > .academic-projects-toggle::after {
+  transform: translateY(0.1rem) rotate(225deg);
+}
+
+.academic-projects-content {
+  margin-top: 0.75rem;
+}
