@@ -16,10 +16,13 @@ subtitle = ""
 
 **심사위원 (Reviewer)**
 
-- IEEE / CVF Computer Vision and Pattern Recognition Conference (CVPR) - 2026
-- IEEE Transactions on Circuits and Systems for Video Technology (TCSVT) - 2026
+*학술지 (Journals)*
 - IEEE Transactions on Image Processing (TIP) - 2026
-- Pattern Recognition (PR) - 2024, 2025  
+- IEEE Transactions on Circuits and Systems for Video Technology (TCSVT) - 2026
+- Pattern Recognition (PR) - 2024, 2025
+
+*학회 (Conferences)*
+- IEEE / CVF Computer Vision and Pattern Recognition Conference (CVPR) - 2026
 - AAAI Conference on Artificial Intelligence (AAAI) - 2023, 2024
 - IEEE International Conference on Big Data and Smart Computing (BigComp) - 2023, 2024
 - Asia-Pacific Web Conference (APWeb) - 2023
